@@ -1,0 +1,14 @@
+{
+  "english": [
+    {
+      "prompt": "How can I renew my Emirates ID?",
+      "intent": "public_service_info"
+    }
+  ],
+  "arabic": [
+    {
+      "prompt": "كيف أجدد بطاقة الهوية الإماراتية؟",
+      "intent": "public_service_info"
+    }
+  ]
+}
